@@ -1,0 +1,59 @@
+<h2>Visual Design Options: Custom Dropdowns & Explanations</h2>
+<p class="subtitle">We will replace browser native select elements with premium Cohere-style dropdowns and add clear, non-technical explanations.</p>
+
+<div class="section">
+  <h3>1. Custom Dropdown Options</h3>
+  <p class="subtitle">Choose how the dropdown selectors (Framework, Language) should be styled:</p>
+  
+  <div class="options">
+    <div class="option selected" data-choice="custom-dropdown" onclick="toggleSelect(this)">
+      <div class="letter">A</div>
+      <div class="content">
+        <h3>(Recommended) Custom React Editorial Dropdown</h3>
+        <p>A fully custom React select dropdown using absolute positioning. Clean, sharp borders, elegant chevron icon, and custom popover items with checkmarks. Styled in Unica77 Cohere Web styling, completely matching DESIGN.md guidelines.</p>
+        <div style="margin-top: 10px; display: inline-flex; flex-direction: column; background: #ffffff; border: 1px solid #17171c; border-radius: 4px; padding: 4px; min-width: 160px; font-family: monospace; font-size: 11px;">
+          <div style="padding: 4px 8px; font-weight: bold; background: #eeece7; display: flex; justify-content: space-between;"><span>TypeScript</span><span>✓</span></div>
+          <div style="padding: 4px 8px; color: #75758a;">JavaScript</div>
+          <div style="padding: 4px 8px; color: #75758a;">Python</div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="option" data-choice="native-dropdown" onclick="toggleSelect(this)">
+      <div class="letter">B</div>
+      <div class="content">
+        <h3>Basic Tailwind-styled Select</h3>
+        <p>Keep browser native `<select>` element but apply custom CSS classes to standard border/spacing. Simple, but when clicked, it still displays the browser's generic default drop-down list.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr style="border: 0; border-top: 1px solid var(--border); margin: 2rem 0;">
+
+<div class="section">
+  <h3>2. Non-Technical Explanations</h3>
+  <p class="subtitle">Choose how to make advanced configuration options clear for non-technical users:</p>
+  
+  <div class="options">
+    <div class="option selected" data-choice="inline-explainers" onclick="toggleSelect(this)">
+      <div class="letter">C</div>
+      <div class="content">
+        <h3>(Recommended) Inline Friendly Explainers & Help Mode</h3>
+        <p>Add a toggle for "Help Explanations" that shows concise, friendly descriptions under complex controls. Makes terms like 'AST', 'Mocks', and 'Branch Coverage' incredibly easy to understand for any developer or stakeholder without removing advanced features.</p>
+        <div style="margin-top: 12px; padding: 12px; background: #f1f5ff; border: 1px solid #d9d9dd; border-radius: 8px; font-size: 12px;">
+          <strong>Include mocks</strong>
+          <div style="color: #616161; font-size: 11px; margin-top: 2px;">💡 Mocks isolate your tests. They fake databases or API requests so tests run instantly and never modify real data.</div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="option" data-choice="tooltip-explainers" onclick="toggleSelect(this)">
+      <div class="letter">D</div>
+      <div class="content">
+        <h3>Subtle Tooltips / Info Icons</h3>
+        <p>Keep the interface extremely clean. Place small "?" info circular badges next to labels. Hovering over a badge displays a brief explainer popup.</p>
+      </div>
+    </div>
+  </div>
+</div>
